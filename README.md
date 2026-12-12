@@ -1,10 +1,10 @@
-# 🪐 CosmiClassifiers: AI-Enabled Detection of Exoplanets from Noisy Astronomical Light Curves
+# CosmiClassifiers: AI-Enabled Detection of Exoplanets from Noisy Astronomical Light Curves
 
 > Automated detection, periodic transit search, and tree ensemble screening of spaceborne astronomical light curves from NASA's Transiting Exoplanet Survey Satellite (TESS).
 
 ---
 
-## 📌 Project Architecture
+## Project Architecture
 
 ```
 Raw TESS Light Curve (FITS / CSV)
@@ -24,15 +24,15 @@ Astrophysical Feature Engineering (12 Interpretable Features / 47 Signal Metrics
        ▼
 Calibrated Tree Ensemble Inference (XGBoost + Random Forest Soft Voting)
        │
-       ├──► 🪐 Transit (Planet Candidate)
-       ├──► ⭐ Eclipsing Binary (False Positive)
-       ├──► 🔄 Blend Contamination
-       └──► ❌ Stellar Variability / Photon Noise
+       ├──► Transit (Planet Candidate)
+       ├──► Eclipsing Binary (False Positive)
+       ├──► Blend Contamination
+       └──► Stellar Variability / Photon Noise
 ```
 
 ---
 
-## 🚀 Quick Start (One Command)
+## Quick Start (One Command)
 
 To run both the **FastAPI Backend (port 8000)** and the **Streamlit Frontend (port 8501)** together:
 
@@ -47,7 +47,7 @@ cd exoplanet-detection
 
 ---
 
-## 📁 Project Directory Structure
+## Project Directory Structure
 
 ```
 exoplanet-demo/
@@ -75,7 +75,7 @@ exoplanet-demo/
 
 ---
 
-## 🔬 12 Key Astrophysical Features
+## 12 Key Astrophysical Features
 
 | Feature | Unit | Astrophysical Purpose |
 |---|---|---|
